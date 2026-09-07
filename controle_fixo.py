@@ -12,7 +12,7 @@ else:
 SUMO_BINARY = "sumo-gui"
 CONFIG_FILE = "simulacao.sumocfg"
 
-# Mantenha os mesmos IDs que você usou no script adaptativo
+
 TLS_ID = "259388725" 
 EDGES_BR116 = ["302666739#4"]
 EDGES_ARTERIAL = ["302666743#2"]
