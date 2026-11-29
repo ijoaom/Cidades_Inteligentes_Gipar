@@ -1,14 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <configuration>
     <input>
         <net-file value="cruzamento.net.xml"/>
         <route-files value="rotas.rou.xml"/>
+        <additional-files value="veiculos.add.xml"/>
     </input>
     <time>
         <begin value="0"/>
-        <end value="3600"/>
+        <end value="60"/>
     </time>
-    <output>
-        <summary-output value="resumo_dados.xml"/>
-        <tripinfo-output value="info_viagens.xml"/>
-    </output>
 </configuration>
