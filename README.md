@@ -245,14 +245,22 @@ A utilização de algoritmos adaptativos e sistemas ciberfísicos demonstra como
 
 Este projeto explora justamente essa integração, investigando alternativas para tornar o gerenciamento do tráfego mais eficiente sem depender exclusivamente de intervenções físicas na malha viária.
 
-## 👨‍💻 Autor
+## 👥 Autores
 
-**João Manoel**
+Trabalho desenvolvido colaborativamente por estudantes e integrantes do GIPAR – IFBA.
 
-Estudante de Sistemas de Informação | IFBA
+1. **Ana Luiza Silva Vasconcelos** — IFBA
+2. **João Manoel Oliveira da Silva** — IFBA
+3. **Luis Alves Correia Filho** — GIPAR – IFBA
+4. **José Alberto Diaz Amando** — GIPAR – IFBA
+5. **Crescêncio Rodrigues Lima Neto** — GIPAR – IFBA
+6. **Cléia Santos Libarino** — GIPAR – IFBA
+7. **João Erivando Soares Marques** — GIPAR – IFBA
+8. **Kenedy Marconi Geraldo dos Santos** — GIPAR – IFBA
 
-GitHub: [@ijoaom](https://github.com/ijoaom)
+📍 Vitória da Conquista – Bahia, Brasil.
 
+**Instituição:** Instituto Federal da Bahia (IFBA).
 ---
 
 ## 📄 Licença
